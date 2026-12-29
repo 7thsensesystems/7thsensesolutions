@@ -99,6 +99,80 @@ input:focus-visible,textarea:focus-visible{outline:2px solid #373BEB;outline-off
 .sticky-talk{transition:opacity .2s ease,transform .2s ease}
 .sticky-talk.is-hidden{opacity:0;transform:translateY(12px);pointer-events:none}
 [hidden]{display:none!important}
+/* ---------- phone layout: same page, about half the scrolling. Desktop is untouched. ---------- */
+@media (max-width:760px){
+.light-page>section>div{padding:38px 20px!important;gap:18px!important}
+.light-page h2{font-size:30px!important}
+/* header on one row */
+header nav{padding:10px 20px!important;flex-wrap:nowrap!important;gap:12px!important}
+header nav img{width:36px!important}
+header nav .btn-primary{padding:10px 16px!important;font-size:14px;white-space:nowrap}
+/* proof: two numbers side by side, client names in one swipeable row */
+#proof>div{padding:28px 20px!important}
+#proof>div>div:first-child{grid-template-columns:1fr 1fr!important;gap:16px!important}
+#proof>div>div:first-child>div{padding-left:12px!important}
+#proof>div>div:first-child>div>div:first-child{font-size:26px!important}
+#proof>div>div:first-child>div:last-child{grid-column:1/-1}
+#proof>div>div:first-child>div:last-child>div:first-child{font-size:20px!important}
+#proof>div>div:last-child{padding-top:20px!important;gap:12px!important}
+#proof ul{flex-wrap:nowrap!important;justify-content:flex-start!important;gap:8px!important;overflow-x:auto;margin:0 -20px!important;padding:0 20px!important;scrollbar-width:none}
+#proof ul::-webkit-scrollbar{display:none}
+#proof li{flex:none}
+/* problem cards: shorter, label dropped */
+.pillars{gap:10px!important}
+.pillar,.pillar .inner{min-height:0!important}
+.pillar .face{padding:16px 18px!important;gap:8px!important;border-radius:16px!important}
+.pillar .face:not(.back)>span:first-child,.pillar .back>span:first-child{display:none!important}
+.pillar .face:not(.back)>span:nth-child(2){font-size:17px!important}
+.pillar .back>span:nth-child(2){gap:4px!important}
+.pillar .back>span:nth-child(2)>span:first-child{font-size:17px!important}
+/* how it works: number beside the text, hairlines not boxes */
+#how ol{gap:0!important}
+#how li{display:grid!important;grid-template-columns:44px minmax(0,1fr);gap:2px 8px!important;padding:14px 0!important;border:0!important;border-top:1px solid #E4E0D9!important;border-radius:0!important;background:none!important}
+#how li>span{grid-row:1/3;font-size:24px!important;padding-top:2px}
+#how li>h3{font-size:17px!important}
+/* the no lock-in box repeats the Handoff step and the About headline */
+#how ol+div{display:none!important}
+/* growth: the four boxes already carry the four words, so the word row goes */
+#grow ol{display:none!important}
+#grow p{font-size:16px!important}
+#grow .orbit{grid-template-columns:1fr 1fr;gap:10px}
+#grow .orbit .core{grid-column:1/-1;padding:12px}
+#grow .orbit .node{padding:14px!important}
+/* stories: names as buttons, the headline number shows in the open story */
+.stories{gap:14px!important}
+.stories [role=tablist]{flex-direction:row!important;flex-wrap:wrap}
+.stories .row{width:auto!important;min-height:44px!important;padding:10px 14px!important;border-radius:999px!important;justify-content:center}
+.stories .row>span:last-child,.stories .row>span:first-child>span:last-child{display:none!important}
+.stories .row>span:first-child>span:first-child{font-size:14px!important}
+.stories [role=tabpanel]{padding:20px!important;gap:14px!important;border-radius:20px!important}
+.stories [role=tabpanel] h3{font-size:22px!important}
+.stories [role=tabpanel]>div:nth-child(2){gap:0!important}
+.stories [role=tabpanel]>div:nth-child(2)>div{gap:4px!important;padding:12px 0!important;border:0!important;border-top:1px solid #E4E0D9!important;border-radius:0!important;background:none!important}
+.stories [role=tabpanel]>div:last-child{padding-top:14px!important}
+/* two ways to start: lists, not boxes in boxes. The systems list repeats How it works. */
+#start>div>div:last-child{gap:14px!important}
+#start>div>div:last-child>div{padding:22px 20px!important;gap:14px!important}
+#start h3{font-size:22px!important}
+#start>div>div:last-child>div>div:not(:first-child){gap:0!important}
+#start>div>div:last-child>div>div:not(:first-child)>div{padding:12px 0!important;border:0!important;border-top:1px solid #E4E0D9!important;border-radius:0!important;background:none!important}
+#start>div>div:last-child>div:last-child>div{display:none!important}
+/* about: smaller portrait, tighter text */
+#about img{aspect-ratio:1/1!important;object-position:50% 15%!important}
+#about>div>div:first-child{max-width:240px!important;justify-self:start!important}
+#about>div>div:first-child>div{inset:10px -10px -10px 10px!important}
+#about p{font-size:16px!important;line-height:1.6!important}
+/* contact */
+#book>div>div{gap:14px!important}
+#book p{font-size:16px!important}
+/* email and LinkedIn are in the footer */
+#book>div>div:first-child>div:has(.contact-pill){display:none!important}
+#book form{padding:20px!important;gap:14px!important}
+#book textarea{height:104px}
+footer>div>div,footer>div{gap:16px!important}
+footer>div:first-child>div{padding:32px 20px!important}
+footer form{flex-basis:100%!important}
+}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -160,7 +234,7 @@ html{scroll-behavior:smooth}
 </div>
 </section>
 
-<section aria-label="Track record" style="border-top: 1px solid #E4E0D9; border-bottom: 1px solid #E4E0D9; background: #FFFFFF">
+<section id="proof" aria-label="Track record" style="border-top: 1px solid #E4E0D9; border-bottom: 1px solid #E4E0D9; background: #FFFFFF">
 <div style="max-width: 1200px; margin: 0 auto; padding: clamp(40px, 5vw, 56px) 24px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 24px">
 <div style="display: flex; flex-direction: column; gap: 6px; padding-left: 20px; border-left: 2px solid #4D83FB"><div style="font-family: Sora, sans-serif; font-weight: 800; font-size: 36px; line-height: 1.1">10 years</div><div style="font-size: 15px; color: #5B6170">building marketing and revenue systems</div></div>
@@ -298,7 +372,7 @@ html{scroll-behavior:smooth}
 </div>
 </section>
 
-<section style="background: #FFFFFF; color: #131721; border-top: 1px solid #E4E0D9">
+<section id="how" style="background: #FFFFFF; color: #131721; border-top: 1px solid #E4E0D9">
 <div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 8vw, 112px) 24px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 14px">
 <div style="font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #0A7A57">How it works</div>
