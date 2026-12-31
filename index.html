@@ -178,13 +178,20 @@ input:focus-visible,textarea:focus-visible{outline:2px solid #373BEB;outline-off
 .fixes b{display:block;font-family:Sora,sans-serif;font-size:17px;color:#131721}
 .price{font-size:15px;color:#3A3F4C;text-align:right}
 .price strong{display:block;font-family:Sora,sans-serif;font-weight:800;font-size:28px;line-height:1.1;color:#373BEB}
-.price em{font-style:normal;color:#5B6170}
+.ask{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:28px;align-items:center;padding:30px clamp(20px,3vw,36px);border-radius:28px;background:#FFFFFF}
+.ask svg{box-sizing:border-box;width:64px;height:64px;padding:16px;border-radius:50%;background:#EEF2FF}
+.ask h3{margin:0;font-size:clamp(22px,2.3vw,30px);line-height:1.15;letter-spacing:-.02em}
+.ask p{margin:6px 0 0;font-size:16px;line-height:1.5;color:#3A3F4C}
+.ask .more{align-self:center;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;text-decoration:none}
 .pick{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;font-size:16px;color:#3A3F4C}
 @media (max-width:860px){.hero>div,.two,.story{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:760px){
 .fixes li{grid-template-columns:48px minmax(0,1fr);gap:6px 16px;padding:22px 0;align-items:start}
 .fixes svg{width:48px;height:48px;padding:12px;grid-row:1/4}
 .price{text-align:left}.price strong{display:inline;font-size:20px}
+.ask{grid-template-columns:48px minmax(0,1fr);gap:8px 16px;align-items:start;padding:22px 20px}
+.ask svg{width:48px;height:48px;padding:12px}
+.ask .more{grid-column:2}
 .pick .big{width:100%}
 .hero h1{font-size:42px}
 .hero-cta .big{width:100%}
@@ -404,10 +411,10 @@ html{scroll-behavior:smooth}
 <h2>Where are you losing leads?</h2>
 <ul class="fixes">
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#373BEB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3.2"/><circle cx="4.5" cy="5" r="2.2"/><circle cx="19.5" cy="5" r="2.2"/><circle cx="4.500" cy="19" r="2.2"/><circle cx="19.5" cy="19" r="2.2"/><path d="M6.200 6.500l3.500 3.300M17.800 6.500l-3.500 3.300M6.200 17.500l3.500-3.300M17.800 17.500l-3.500-3.300"/></g></svg><h3>They reach out, then go quiet.</h3><p><b>Connected Build</b>Every lead gets a reply and a follow-up, even on your busiest day.</p><span class="price">from <strong>$750</strong></span></li>
-<li><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#373BEB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16A1.5 1.5 0 0 1 21.500 6v9a1.5 1.5 0 0 1-1.500 1.500h-9L6 21v-4.500H4A1.5 1.5 0 0 1 2.500 15V6A1.5 1.5 0 0 1 4 4.500z"/><path d="M12 7l.9 2.600 2.600.9-2.600.9L12 14l-.9-2.600-2.600-.9 2.600-.9z"/></g></svg><h3>My AI doesn't sound like me.</h3><p><b>AI Check-Up</b>I review what it says and sends, fix the voice, and set what needs your OK first.</p><span class="price"><!-- PRICE NEEDED before launch --><em>Price to be set</em></span></li>
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><g transform="translate(0 0) scale(1.0)" fill="none" stroke="#373BEB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M7 16v-4M12 16V7M17 16v-6"/></g></svg><h3>I can't tell what brings people in.</h3><p><b>Tracking Check-Up</b>See what your analytics is missing.</p><span class="price">from <strong>$389</strong></span></li>
 <li><svg viewBox="0 0 24 24" aria-hidden="true"><g transform="translate(0 0) scale(1.0)" fill="none" stroke="#373BEB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></g></svg><h3>Past customers forgot about me.</h3><p><b>Seasonal Campaign</b>Written, designed, and sent.</p><span class="price">from <strong>$389</strong></span></li>
 </ul>
+<div class="ask"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="#373BEB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h16A1.5 1.5 0 0 1 21.500 6v9a1.5 1.5 0 0 1-1.500 1.500h-9L6 21v-4.500H4A1.5 1.5 0 0 1 2.500 15V6A1.5 1.5 0 0 1 4 4.500z"/><path d="M12 7l.9 2.600 2.600.9-2.600.9L12 14l-.9-2.600-2.600-.9 2.600-.9z"/></g></svg><div><h3>What do you need AI to do that it isn't great at yet?</h3><p>Tell me in a sentence. I'll tell you if it's fixable.</p></div><a href="#book" class="more" data-ask="I need AI to ">Tell me →</a></div>
 <p class="fine">Paying for tools you don't use? A Tool Stack Audit starts at $389. Full rebuilds can run $8,000+. You'll always get a clear quote first.</p>
 <div class="pick"><a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2ihGTnjK_ADKunu6BIwyBelCXNJGZrNhhanmxzteIu9calpvYcj_o9ld1ZhANiABd0veh3dwn1" target="_blank" rel="noopener" class="btn-primary big">Book a systems call</a><span>Not sure? We'll figure it out on the call.</span></div>
 </div>
@@ -607,6 +614,19 @@ html{scroll-behavior:smooth}
       var on = !inner.classList.contains('flipped');
       inner.classList.toggle('flipped', on);
       flip.setAttribute('aria-pressed', on ? 'true' : 'false');
+      return;
+    }
+    var ask = e.target.closest('[data-ask]');
+    if (ask) {
+      // start their message for them, but never overwrite one they've begun
+      var box = document.querySelector('form[name="contact"] textarea');
+      if (box) {
+        e.preventDefault();
+        if (!box.value.trim()) box.value = ask.getAttribute('data-ask');
+        box.scrollIntoView({ block: 'center' });
+        box.focus({ preventScroll: true });
+        box.setSelectionRange(box.value.length, box.value.length);
+      }
       return;
     }
     if (e.target.closest('[data-nl-close]')) closePop();
